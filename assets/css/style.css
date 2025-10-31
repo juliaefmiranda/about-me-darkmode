@@ -156,16 +156,18 @@ ul {
     list-style: none;
     padding: 0.9rem;
     display: flex;
-    gap: 1rem;
+    gap: 0.5rem;
     padding-bottom: 0.3rem;
+    margin-left: -4%;
+    margin-top: 2%;
 }
 
 li {
     background-color: rgb(255, 255, 255);
-    padding: 0.7rem;
+    padding: 0.8rem;
     border-left: 0.25rem solid rgb(255, 158, 211);
-    font-size: 1rem;
-    min-width: 14.5rem;
+    font-size: 0.9rem;
+    min-width: 13.5rem;
 }
 
 li:hover {
